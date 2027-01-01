@@ -10,6 +10,7 @@ In this repository, open Settings, then Pages. Under "Build and deployment", cho
 
 - `index.html`: the whole game
 - `human.js`: the rider model and its textures
+- `rider-*.js`: faces and hair for the riders you unlock
 
 ## Credits
 
